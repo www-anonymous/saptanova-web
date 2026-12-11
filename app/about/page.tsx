@@ -10,7 +10,7 @@ const team = [
     initial: "T",
     image: "/tharun.jpg",
     bio: "Leading Saptanova Technologies with a focus on purposeful innovation, strategic growth, and customer-first execution. With an MBA from JNTUA and experience as an Assistant Professor and HR professional at Capgemini, Tharun is focused on bridging business challenges with modern technology and software engineering.",
-    linkedin: "https://www.linkedin.com/in/tharun-s-stark/",
+    linkedin: "www.linkedin.com/in/tharun-sathiyavel-8a6629229",
     email: "tharun@saptanova.in",
   },
   {
