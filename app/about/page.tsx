@@ -5,7 +5,7 @@ import { Eye, Target, Award, ArrowRight, Mail, Sparkles } from "lucide-react";
 
 const team = [
   {
-    name: "Tharun",
+    name: "Tharun Sathiyavel",
     role: "CO-FOUNDER, CEO & CTO",
     initial: "T",
     image: "/tharun.jpg",
